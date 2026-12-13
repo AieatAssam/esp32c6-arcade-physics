@@ -1,0 +1,26 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "board.c"
+        "gfx.c"
+        "launcher.c"
+        "game_flap.c"
+        "game_dash.c"
+        "game_cave.c"
+        "game_orbit.c"
+        "sim_sand.c"
+        "sim_fluid.c"
+        "sim_swarm.c"
+        "sim_wave.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        esp_lcd
+        esp_driver_spi
+        esp_driver_gpio
+        esp_driver_ledc
+        esp_driver_rmt
+        esp_driver_usb_serial_jtag
+        esp_driver_tsens
+        nvs_flash
+        esp_timer
+)
